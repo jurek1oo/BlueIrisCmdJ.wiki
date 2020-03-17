@@ -1,8 +1,10 @@
 # -ptzcam, --ptz-cam <arg>
 
-PTZ camera to send PTZ Button Number: ptz-button to it. Argument is camera-short-name.
+PTZ camera to send PTZ Button Number: ptz-button to it. Mandatory argument is the camera-short-name.
 
-# -ptzbutton,--ptz-button <arg> 
+# -ptzbutton, --ptz-button <arg> 
+Mandatory argument is the button number.
+Both options (--ptz-cam and --ptz-button) need to be present, if one of them is present.
 
 | Button Number | Description |
 |:------ |:--------- |

@@ -4,7 +4,7 @@ PTZ camera to send PTZ Button Number: ptz-button to it. Mandatory argument is th
 
 # -ptzbutton, --ptz-button <arg> 
 Mandatory argument is the button number.
-Both options (--ptz-cam and --ptz-button) need to be present, if one of them is present.
+Both options (--ptz-cam and --ptz-button) need to be present, if one of them is present, on the command line.
 
 | Button Number | Description |
 |:------ |:--------- |

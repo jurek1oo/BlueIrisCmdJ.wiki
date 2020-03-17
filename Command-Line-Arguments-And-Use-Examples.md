@@ -25,7 +25,8 @@
 | -lsch,--list-schedules        |  List all available schedules. |
 | -p,--password <arg>            | Password to use when connecting. |
 | -ptzbutton,--ptz-button <arg> |  PTZ Button Number: ptz-button to send to cam |
-| |                               #0: Pan left#1: Pan right |
+| |                                    #0: Pan left |
+| |                                    #1: Pan right |
 | |                                    #2: Tilt up |
  | |                                   #3: Tilt down |
 | |                                    #4: Center or home (if supported by camera) |

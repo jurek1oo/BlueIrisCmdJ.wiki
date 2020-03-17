@@ -16,7 +16,7 @@
 | -gs,--get-status         | Get Blue Iris status: signal, active profile and schedule. |
 | -h,--help                 |      Show help. |
 | -host,--host <arg>        |      Blue Iris host to connect to. |
-| [-la --list-alerts](list-alerts) <arg>  | List alerts for camera short name, 'index' for all cameras |
+| [-la, --list-alerts](list-alerts) <arg>  | List alerts for camera short name. All cameras if arg is omitted. |
 | -lad,--list-alerts-date <arg> |  List alerts from date (sql type) yyyy-mm-dd hh:mm e.g. 2020-03-27 23:05 |
 | -lc,--list-cams               |  List all available cameras. |
 | -lf,--log-file <arg>          |  log file name, eg. /home/jurek/biLog.log. |
@@ -37,7 +37,7 @@
 | |                                    #27..33: Contrast 0-6 |
 | |                                    #34..35: IR on, off |
  | |                                   #101..120: Go to preset position 1..20 |
-|  -ptzcam,--ptz-cam <arg>    |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
+| -ptzcam,--ptz-cam <arg>    |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
 | -sch,--set-schedule <arg>   |    Set current schedule: schedule name. |
 | -sp,--set-profile <arg>    |     Set current profile: profile name. |
 | -ss,--set-signal <arg>     |     Set current signal. |

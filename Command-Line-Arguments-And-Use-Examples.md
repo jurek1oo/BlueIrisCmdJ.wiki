@@ -42,8 +42,8 @@
 | -sp,--set-profile <arg>    |     Set current profile: profile name. |
 | -ss,--set-signal <arg>     |     Set current signal. |
 | -t,--trigger <arg>          |    Trigger camera: camera-short-name. |
-| -u,--user <arg>            |     User to use when connecting. |
-| -v,--version               |     show BlueIrisCmdJ version. |
+| -u,--user <arg>            |     User to use when connecting. |sql
+| -v,--version               |     show BlueIrisCmdJ version. |sql
 
 ***
 

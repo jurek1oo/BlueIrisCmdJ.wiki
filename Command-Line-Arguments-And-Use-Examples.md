@@ -24,8 +24,8 @@
 | -lp,--list-profiles           |  List all available profiles. |
 | -lsch,--list-schedules        |  List all available schedules. |
 | -p,--password <arg>            | Password to use when connecting. |
-| [-ptzbutton, --ptz-button <arg>](ptz-cam) |  PTZ Button Number: ptz-button to send to cam |
-| [-ptzcam, --ptz-cam <arg>](ptz-cam)   |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
+| [-ptzbutton,--ptz-button](ptz-cam) |  PTZ Button Number: ptz-button to send to cam |
+| [-ptzcam, --ptz-cam](ptz-cam)   |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
 | -sch,--set-schedule <arg>   |    Set current schedule: schedule name. |
 | -sp,--set-profile <arg>    |     Set current profile: profile name. |
 | -ss,--set-signal <arg>     |     Set current signal. |

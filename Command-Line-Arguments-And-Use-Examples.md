@@ -8,11 +8,11 @@
 ***
 
 | command | description |
-|:-------------------------------- |:-------------------------------------------------- |
+|:-------------------------------- |:---------------------------------- |
 | -cd, --cam-disable &lt;arg&gt; | Camera disable: camera-short-name. |
-| -ce, --cam-enable <arg>  | Camera enable: camera-short-name. |
+| -ce, --cam-enable &lt;arg&gt;| Camera enable: camera-short-name. |
 | -debug, --debug          | Debug Log level - to be compatible with BlueIrisCmd. sets -ll debug. |
-| -gcc, --get-camconfig <arg> |  Get camera configuration: cam short name. |
+| -gcc, --get-camconfig&lt;arg&gt;|  Get camera configuration: cam short name. |
 | -gs, --get-status         | Get Blue Iris status: signal, active profile and schedule. |
 | -h, --help                 | Show help. |
 | -host, --host <arg>        | Blue Iris host to connect to. |

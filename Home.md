@@ -8,7 +8,7 @@
 * Provide Java application examples controlling Blue Iris via Jason API.
 * Get feedback from users.
 
-2. Command Line Arguments And Use Examples.
+2. [Command Line Arguments And Use Examples](Command-Line-Arguments-And-Use-Examples)
 
 
 

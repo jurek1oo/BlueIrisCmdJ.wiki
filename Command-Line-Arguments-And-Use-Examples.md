@@ -6,7 +6,10 @@
        [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v]
 
 ***
-* -cd,--cam-disable <arg> &nbsp;&nbsp;&nbsp;&nbsp;Camera disable: camera-short-name.
+
+| command | description |
+| -------------------------------- | -------------------------------------------------- |
+| -cd,--cam-disable <arg> | Camera disable: camera-short-name. |
 * -ce,--cam-enable <arg>          Camera enable: camera-short-name.
 * -debug,--debug                  Debug Log level - to be compatible with
                                  BlueIrisCmd. sets -ll debug.

@@ -24,20 +24,8 @@
 | -lp,--list-profiles           |  List all available profiles. |
 | -lsch,--list-schedules        |  List all available schedules. |
 | -p,--password <arg>            | Password to use when connecting. |
-| -ptzbutton,--ptz-button <arg> |  PTZ Button Number: ptz-button to send to cam |
-| |                                    #0: Pan left |
-| |                                    #1: Pan right |
-| |                                    #2: Tilt up |
- | |                                   #3: Tilt down |
-| |                                    #4: Center or home (if supported by camera) |
- | |                                   #5: Zoom in |
-| |                                    #6: Zoom out |
-| |                                    #8..10: Power mode, 50, 60, or outdoor |
-| |                                    #11..26: Brightness 0-15 |
-| |                                    #27..33: Contrast 0-6 |
-| |                                    #34..35: IR on, off |
- | |                                   #101..120: Go to preset position 1..20 |
-| -ptzcam,--ptz-cam <arg>    |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
+| [-ptzbutton, --ptz-button <arg>](ptz-cam) |  PTZ Button Number: ptz-button to send to cam |
+| [-ptzcam, --ptz-cam <arg>](ptz-cam)   |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
 | -sch,--set-schedule <arg>   |    Set current schedule: schedule name. |
 | -sp,--set-profile <arg>    |     Set current profile: profile name. |
 | -ss,--set-signal <arg>     |     Set current signal. |

@@ -1,10 +1,10 @@
-# -la, --list-alerts <arg>	
+# -la, --list-alerts &lt;arg&gt; 	
 
 List alerts for camera short name passed as argument. Optional argument is cam-short-name. If camera name argument is omitted, you get alerts for all the cameras in the BlueIris system. 
 
 ***
 
-# -lad, --list-alerts-date <arg>	
+# -lad, --list-alerts-date &lt;arg&gt; 	
 
 List alerts from the date / time (SQL date format) yyyy-mm-dd hh:mm e.g. 2020-03-27 23:05.
 Once you specify --list-alerts-date option, you have to provide argument as the date/time parameter. Time part of the argument may be omitted. 00:00 time is assumed. Alerts are listed for camera specified in --list-alerts option.

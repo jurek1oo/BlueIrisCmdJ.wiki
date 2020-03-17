@@ -1,17 +1,16 @@
 # Command Line Arguments And Use Examples
-
-------------------------------------------
-usage: BluIrisCmdJ [-cd <arg>] [-ce <arg>] [-debug] [-gcc <arg>] [-gs] [-h]
+## usage: BluIrisCmdJ [-cd <arg>] [-ce <arg>] [-debug] [-gcc <arg>] [-gs] [-h]
        [-host <arg>] [-la <arg>] [-lad <arg>] [-lc] [-lf <arg>] [-ll <arg>]
        [-lp] [-lsch] [-p <arg>] [-ptzbutton <arg>] [-ptzcam <arg>] [-sch <arg>]
        [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v]
-----------------------------------
+
 * -cd,--cam-disable <arg>         Camera disable: camera-short-name.
 * -ce,--cam-enable <arg>          Camera enable: camera-short-name.
 * -debug,--debug                  Debug Log level - to be compatible with
                                  BlueIrisCmd. sets -ll debug.
 * -gcc,--get-camconfig <arg>      Get camera configuration: cam short name.
-* -gs,--get-status                Get Blue Iris status: signal, active profile
+* -gs,--get-status                Get Blue Iris status: signal, active profile----------------------------------
+
                                  and schedule
 * -h,--help                       show help.
 * -host,--host <arg>              Blue Iris host to connect to.

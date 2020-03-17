@@ -9,7 +9,7 @@
 
 | command | description |
 |:-------------------------------- |:-------------------------------------------------- |
-| -cd, --cam-disable <arg> | Camera disable: camera-short-name. |
+| -cd, --cam-disable &lt;arg&gt; | Camera disable: camera-short-name. |
 | -ce, --cam-enable <arg>  | Camera enable: camera-short-name. |
 | -debug, --debug          | Debug Log level - to be compatible with BlueIrisCmd. sets -ll debug. |
 | -gcc, --get-camconfig <arg> |  Get camera configuration: cam short name. |

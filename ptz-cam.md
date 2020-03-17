@@ -1,10 +1,11 @@
-#-ptzcam, --ptz-cam <arg>
+# -ptzcam, --ptz-cam <arg>
 
 PTZ camera to send PTZ Button Number: ptz-button to it. Argument is camera-short-name.
 
--ptzbutton,--ptz-button <arg> 
-| PTZ Button Number | Description |
-|:------ |:------------ |
+# -ptzbutton,--ptz-button <arg> 
+
+| Button Number | Description |
+|:------ |:--------- |
 |  #0: | Pan left |
 |  #1: | Pan right |
 |  #2: | Tilt up |

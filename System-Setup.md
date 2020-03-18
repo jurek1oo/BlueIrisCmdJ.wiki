@@ -1,6 +1,6 @@
 # System Setup
 
-1. Java
+## Java
 
 You need Java installed on your system. Project jar has been compiled with java 11. You can change Java version in pom file, and recompile the project with maven (mvn). This project works with Java 8 as well, as it is my Raspberry pi 3 Java version. 
 Check Java version of your system with:
@@ -19,7 +19,7 @@ Getting help, change to place where you downloaded jar, and run in terminal wind
 
 Replace ? with jar version.
 
-2. BlueIris (BI) System
+## BlueIris (BI) System
 
 You need to have http access to BI security system. In BI, you have to go to Settings and you need to configure Web server. Make sure that you record your user name and password. You need following parameters to connect to BI:
 

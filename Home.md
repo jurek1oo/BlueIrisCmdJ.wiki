@@ -6,7 +6,7 @@
 * Try to make it user friendly, by providing standard Java objects.
 * Provide command line examples of the software use.
 * Provide Java application examples controlling Blue Iris via Jason API.
-* Get feedback from users.
+* Get feedback from users along the way.
 
 ## [System Setup](System-Setup)
 

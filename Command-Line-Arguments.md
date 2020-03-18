@@ -1,7 +1,7 @@
 # Command Line Arguments
 ### usage: BluIrisCmdJ 
        [-cd <arg>] [-ce <arg>] [-debug] [-gcc <arg>] [-gs] [-h]
-       [-host <arg>] [-la <arg>] [-lad <arg>] [-lc] [-lf <arg>] [-ll <arg>]
+       [-host <arg>] [-la <arg>] [-lad <arg>] [-da] [-lc] [-lf <arg>] [-ll <arg>]
        [-lp] [-lsch] [-p <arg>] [-ptzbutton <arg>] [-ptzcam <arg>] [-sch <arg>]
        [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v]
 
@@ -12,6 +12,7 @@
 | -cd, --cam-disable &lt;arg&gt; | Camera disable: camera-short-name. |
 | -ce, --cam-enable &lt;arg&gt;| Camera enable: camera-short-name. |
 | -debug, --debug          | Debug Log level - to be compatible with BlueIrisCmd. sets -ll debug. |
+| -da, --delete-alerts     | Delete all alerts. |
 | -gcc, --get-camconfig &lt;arg&gt;|  Get camera configuration: cam short name. |
 | -gs, --get-status         | Get Blue Iris status: signal, active profile and schedule. |
 | -h, --help                 | Show help. |

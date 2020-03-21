@@ -5,7 +5,7 @@ Default log is in the application execution directory.
 
 # -ll, --log-level &lt;arg&gt;	
 
-Valid log levels: error, info, debug or trace. Default avlue is info.
+Valid log levels: error, info, debug or trace. Default value is info.
 
 # Example Use
 

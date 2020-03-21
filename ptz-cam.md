@@ -20,3 +20,11 @@ Both options (--ptz-cam and --ptz-button) need to be present, if one of them is 
 |  #27..33: | Contrast 0-6 |
 |  #34..35: | IR on, off |
 |  #101..120: | Go to preset position 1..20 |
+
+
+# Example Use
+
+This will pan camera Ceiling1 left:
+
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --ptz-cam Ceiling1 --ptz-button 0
+

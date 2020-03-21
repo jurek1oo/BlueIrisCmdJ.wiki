@@ -17,9 +17,9 @@ Json with parameters to be set by --set-camconfig option. Example of json:
 |reset | true | reset the camera |
 |enable | true or false  | enable or disable the camera |
 |pause | n  | sends a pause command, and returns a value in seconds |
-|   -1 |  | pause indefinitely |
-|    0 | un-pause |
-| 1..3 |  add 30 seconds, 1 minute, 1 hour to the pause time |
+|    | -1 | pause indefinitely |
+| &nsb&nsb   |  0 | un-pause |
+|  | 1..3 |  add 30 seconds, 1 minute, 1 hour to the pause time |
 |motion | true or false enable or disable the motion detector |
 |schedule | true or false enable or disable the camera's custom schedule |
 |ptzcycle | true or false enable or disable the preset-cycle feature |

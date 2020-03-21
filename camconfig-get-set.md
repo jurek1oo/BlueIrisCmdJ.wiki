@@ -1,0 +1,41 @@
+# -gcc, --get-camconfig  &lt;arg&gt; 
+
+Get camera configuration, where &lt;arg&gt; is camera short name.
+
+# -scc, --set-camconfig  &lt;arg&gt; 
+
+Set camconfig for given &lt;arg&gt; camera short name. Json with parameters need to be provide with --json option.
+
+# -j, --json  &lt;arg&gt; 
+
+Json with parameters to be set by --set-camconfig option. Example of json &lt;arg&gt;:
+
+#### '{ "reset":false,"enable":true,"pause":0,"motion":true,"schedule":true,"ptzcycle":true, "ptzevents":true,"alerts":0"record":2}'
+
+You do not need to send all elements in the json. Json with only a few values (or one) is valid. You need to enclose the json in quotes on command line.
+
+| Element | Value | Description |
+|:-------|:-----------------|:-------------------------|
+|reset | true | reset the camera |
+|enable | true or false  | enable or disable the camera |
+|pause | n  | sends a pause command, and returns a value in seconds |
+|  | -1 | pause indefinitely |
+|  |  0 | un-pause |
+|  | 1..3 |  add 30 seconds, 1 minute, 1 hour to the pause time |
+|motion | true or false enable or disable the motion detector |
+|schedule | true or false enable or disable the camera's custom schedule |
+|ptzcycle | true or false enable or disable the preset-cycle feature |
+|ptzevents | true or false enable or disable the PTZ event schedule |
+|alerts | n sets the corresponding alert function |
+|record | n sets the corresponding record function |
+
+# Example Use
+
+This will give you camconfig for camera Ceiling1:
+
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --get-camconfig Ceiling1
+
+This will disable camera Ceiling1:
+
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --set-camconfig Ceiling1 --json '{ "enable":false }'
+

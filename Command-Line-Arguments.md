@@ -26,7 +26,7 @@
 | [-ptzbutton, --ptz-button &lt;arg&gt; ](ptz-cam) |  PTZ Button Number: ptz-button to send to cam |
 | [-ptzcam, --ptz-cam &lt;arg&gt; ](ptz-cam)   |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
 | -rct, --reset-cams-stats  &lt;arg&gt; |    Reset statistics of for all cameras. |
-| -scc, --set-camconfig &lt;arg&gt; |   Set camera configuration: cam short name and option --json. |
+| [-scc, --set-camconfig &lt;arg&gt; ](get-set-camconfig)|   Set camera configuration: cam short name and option --json. |
 | -sch, --set-schedule  &lt;arg&gt; |    Set current schedule: schedule name. |
 | -sp, --set-profile &lt;arg&gt; |     Set current profile: profile name. |
 | -ss, --set-signal &lt;arg&gt; |     Set current signal. |

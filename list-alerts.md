@@ -11,7 +11,7 @@ Once you specify --list-alerts-date option, you have to provide argument as the 
 
 24 hours clock is used. Your local Java time zone is used. if Blue Iris runs on system with different time zone, you can specify Java time zone on the command line.
 
-java -Duser.timezone=EST -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin ...
+#### java -Duser.timezone=EST -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin ...
 
 
 If you omit the --list-alerts-date option, you get alerts for all the time, in the BlueIris system, restricted by --list-alerts cam-short-name. 
@@ -21,15 +21,15 @@ If you omit the --list-alerts-date option, you get alerts for all the time, in t
 ## Usage:
 * This will give you all alerts for all time and all cameras in BlueIris system:
 
-java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --list-alerts
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --list-alerts
 
 * This will give you alerts for Ceiling1 camera with no time restrictions in BlueIris system:
 
-java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --list-alerts Ceiling1
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --list-alerts Ceiling1
 
 * This will give you alerts for Ceiling1 camera recorded after 11 PM 5minutes, 2020 March 27.
 
-java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --la Ceiling1 -lad "2020-03-27 23:05"
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --la Ceiling1 -lad "2020-03-27 23:05"
 
 ***
 

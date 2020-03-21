@@ -2,7 +2,7 @@
 ### usage: BluIrisCmdJ 
 |                                          Short Version         |
 |:----------------------------------------------------------------------------|
-|[[-da](alerts-delete)] [[-gcc <arg>](camconfig-get-set)] [-gs] [-h] [-host <arg>] [[-j <arg>](camconfig-get-set)] [[-la <arg>](alerts-list)] [[-lad <arg>](alerts-list)] [-lc] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-lp] [-lsch] [-p <arg>] |
+|[[-da](alerts-delete)] [[-gcc <arg>](camconfig-get-set)] [-gs] [-h] [-host <arg>] [[-j <arg>](camconfig-get-set)] [[-la <arg>](alerts-list)] [[-lad <arg>](alerts-list)] [[-lc](cams-list)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-lp] [-lsch] [-p <arg>] |
 | [[-ptzbutton <arg>](ptz)] [[-ptzcam <arg>](ptz)] [-rct] [[-scc <arg>](camconfig-get-set)] [-sch <arg>] [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v] |
 
 ***
@@ -17,7 +17,7 @@
 | [-j, --jason &lt;arg&gt; ](camconfig-get-set)| Json for set-camconfig option. |
 | [-la, --list-alerts &lt;arg&gt; ](alerts-list) | List alerts for camera short name. All cameras if arg is omitted. |
 | [-lad, --list-alerts-date &lt;arg&gt; ](alerts-list) | List alerts from date (sql type) yyyy-mm-dd hh:mm e.g. 2020-03-27 23:05 |
-| -lc, --list-cams               |  List all available cameras. |
+| [-lc, --list-cams](cams-list)               |  List all available cameras. |
 | [-lf, --log-file  &lt;arg&gt;](log-file-level)|  log file name, eg. /home/jurek/log/myLog.log. |
 | [-ll, --log-level &lt;arg&gt;](log-file-level)| Log levels: error, info, debug or trace. |
 | -lp, --list-profiles           |  List all available profiles. |

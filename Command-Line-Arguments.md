@@ -10,11 +10,11 @@
 |:-------------------------------- |:---------------------------------- |
 | -da, --delete-alerts     | Delete all alerts. |
 | -debug, --debug          | Debug Log level - to be compatible with BlueIrisCmd. sets -ll debug. |
-| [-gcc, --get-camconfig &lt;arg&gt;](get-set-camconfig)|  Get camera configuration: cam short name. |
+| [-gcc, --get-camconfig &lt;arg&gt;](camconfig-get-set)|  Get camera configuration: cam short name. |
 | -gs, --get-status         | Get Blue Iris status: signal, active profile and schedule. |
 | -h, --help                 | Show help. |
 | -host, --host &lt;arg&gt; | Blue Iris host to connect to. |
-| [-j, --jason &lt;arg&gt; ](get-set-camconfig)| Json for set-camconfig option. |
+| [-j, --jason &lt;arg&gt; ](camconfig-get-set)| Json for set-camconfig option. |
 | [-la, --list-alerts &lt;arg&gt; ](alerts-list) | List alerts for camera short name. All cameras if arg is omitted. |
 | [-lad, --list-alerts-date &lt;arg&gt; ](alerts-list) | List alerts from date (sql type) yyyy-mm-dd hh:mm e.g. 2020-03-27 23:05 |
 | -lc, --list-cams               |  List all available cameras. |

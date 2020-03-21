@@ -1,22 +1,20 @@
 # Command Line Arguments
 ### usage: BluIrisCmdJ 
-       [-cd <arg>] [-ce <arg>] [-debug] [-gcc <arg>] [-gs] [-h]
-       [-host <arg>] [-la <arg>] [-lad <arg>] [-da] [-lc] [-lf <arg>] [-ll <arg>]
-       [-lp] [-lsch] [-p <arg>] [-ptzbutton <arg>] [-ptzcam <arg>] [-sch <arg>]
-       [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v]
-
+       [-da] [-debug] [-gcc <arg>] [-gs] [-h] [-host <arg>] [-j <arg>] [-la <arg>]
+       [-lad <arg>] [-lc] [-lf <arg>] [-ll <arg>] [-lp]
+       [-lsch] [-p <arg>] [-ptzbutton <arg>] [-ptzcam <arg>] [-rct] [-scc <arg>]
+       [-sch <arg>] [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v]
 ***
 
 | command | description |
 |:-------------------------------- |:---------------------------------- |
-| -cd, --cam-disable &lt;arg&gt; | Camera disable: camera-short-name. |
-| -ce, --cam-enable &lt;arg&gt;| Camera enable: camera-short-name. |
-| -debug, --debug          | Debug Log level - to be compatible with BlueIrisCmd. sets -ll debug. |
 | -da, --delete-alerts     | Delete all alerts. |
+| -debug, --debug          | Debug Log level - to be compatible with BlueIrisCmd. sets -ll debug. |
 | -gcc, --get-camconfig &lt;arg&gt;|  Get camera configuration: cam short name. |
 | -gs, --get-status         | Get Blue Iris status: signal, active profile and schedule. |
 | -h, --help                 | Show help. |
 | -host, --host &lt;arg&gt; | Blue Iris host to connect to. |
+| -j, --jason &lt;arg&gt; | Json for set-camconfig option. |
 | [-la, --list-alerts &lt;arg&gt; ](list-alerts) | List alerts for camera short name. All cameras if arg is omitted. |
 | [-lad, --list-alerts-date &lt;arg&gt; ](list-alerts) | List alerts from date (sql type) yyyy-mm-dd hh:mm e.g. 2020-03-27 23:05 |
 | -lc, --list-cams               |  List all available cameras. |
@@ -27,6 +25,8 @@
 | -p, --password &lt;arg&gt; | Password to use when connecting. |
 | [-ptzbutton, --ptz-button &lt;arg&gt; ](ptz-cam) |  PTZ Button Number: ptz-button to send to cam |
 | [-ptzcam, --ptz-cam &lt;arg&gt; ](ptz-cam)   |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
+| -rct, --reset-cams-stats  &lt;arg&gt; |    Reset statistics of for all cameras. |
+| -scc, --set-camconfig <arg>  &lt;arg&gt; |   Get camera configuration: cam short name. |
 | -sch, --set-schedule  &lt;arg&gt; |    Set current schedule: schedule name. |
 | -sp, --set-profile &lt;arg&gt; |     Set current profile: profile name. |
 | -ss, --set-signal &lt;arg&gt; |     Set current signal. |

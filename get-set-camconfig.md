@@ -1,1 +1,31 @@
-get-set-camconfig
+# -gcc, --get-camconfig <arg>
+
+Get camera configuration, where <arg> is camera short name.
+
+# -scc, --set-camconfig <arg>
+
+Set camconfig for given camera short name. Json with parameters need to be provide with --json option.
+
+# -j, --json <arg>
+
+Json with parameters to be set by --set-camconfig option. Example of json:
+
+#### { "reset":false,"enable":true,"pause":0,"motion":true,"schedule":true,"ptzcycle":true, "ptzevents":true,"alerts":0"record":2}
+| Element | Value | Description |
+|:-------|:-----------------|:-------------------------|
+|reset | true | reset the camera |
+|enable | true or false  | enable or disable the camera |
+|pause | n  | sends a pause command, and returns a value in seconds |
+|   -1 |  | pause indefinitely |
+|    0 | un-pause |
+| 1..3 |  add 30 seconds, 1 minute, 1 hour to the pause time |
+|motion | true or false enable or disable the motion detector |
+|schedule | true or false enable or disable the camera's custom schedule |
+|ptzcycle | true or false enable or disable the preset-cycle feature |
+|ptzevents | true or false enable or disable the PTZ event schedule |
+|alerts | n sets the corresponding alert function |
+|record | n sets the corresponding record function |
+
+
+
+

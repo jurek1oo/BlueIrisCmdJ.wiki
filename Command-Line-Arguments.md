@@ -1,10 +1,12 @@
 # Command Line Arguments
 ### usage: BluIrisCmdJ 
-       |:-------------------------------- |
- |:[-da](alerts-delete) [-gcc <arg>](camconfig-get-set) [-gs] [-h] [-host <arg>] [-j <arg>](camconfig-get-set) [-la <arg>](alerts-list) |
-|:[-lad <arg>](alerts-list) [-lc] [-lf <arg>](log-file-level) [-ll <arg>](log-file-level) [-lp] |
-|: [-lsch] [-p <arg>] [-ptzbutton <arg>](ptz) [-ptzcam <arg>](ptz) [-rct] [-scc <arg>](camconfig-get-set) |
-|:[-sch <arg>] [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v] |
+| Short Version |
+|:--------------|
+|[-da](alerts-delete) [-gcc <arg>](camconfig-get-set) [-gs] [-h] [-host <arg>] [-j <arg>](camconfig-get-set) [-la <arg>](alerts-list) |
+|[-lad <arg>](alerts-list) [-lc] [-lf <arg>](log-file-level) [-ll <arg>](log-file-level) [-lp] |
+|[-lsch] [-p <arg>] [-ptzbutton <arg>](ptz) [-ptzcam <arg>](ptz) [-rct] [-scc <arg>](camconfig-get-set) |
+|[-sch <arg>] [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v] |
+
 ***
 
 | command | description |

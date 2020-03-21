@@ -31,11 +31,11 @@ You do not need to send all elements in the json. Json with only a few values (o
 
 # Example Use
 
-This will give you camconfig for camera Ceiling1:
+* This will give you camconfig for camera Ceiling1:
 
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --get-camconfig Ceiling1
 
-This will disable camera Ceiling1:
+* This will disable camera Ceiling1:
 
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --set-camconfig Ceiling1 --json '{ "enable":false }'
 

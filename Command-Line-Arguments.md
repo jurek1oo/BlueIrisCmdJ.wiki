@@ -1,14 +1,14 @@
 # Command Line Arguments
 ### usage: BluIrisCmdJ 
-       [-da] [-gcc <arg>] [-gs] [-h] [-host <arg>] [-j <arg>] [-la <arg>]
-       [-lad <arg>] [-lc] [-lf <arg>] [-ll <arg>] [-lp]
-       [-lsch] [-p <arg>] [-ptzbutton <arg>] [-ptzcam <arg>] [-rct] [-scc <arg>]
+       [-da](alerts-delete) [-gcc <arg>](camconfig-get-set) [-gs] [-h] [-host <arg>] [-j <arg>](camconfig-get-set) [-la <arg>](alerts-list)
+       [-lad <arg>](alerts-list) [-lc] [-lf <arg>](log-file-level) [-ll <arg>](log-file-level) [-lp]
+       [-lsch] [-p <arg>] [-ptzbutton <arg>](ptz) [-ptzcam <arg>](ptz) [-rct] [-scc <arg>](camconfig-get-set)
        [-sch <arg>] [-sp <arg>] [-ss <arg>] [-t <arg>] [-u <arg>] [-v]
 ***
 
 | command | description |
 |:-------------------------------- |:---------------------------------- |
-| -da, --delete-alerts     | Delete all alerts. |
+| [-da, --delete-alerts](alerts-delete)     | Delete all alerts. |
 | [-gcc, --get-camconfig &lt;arg&gt;](camconfig-get-set)|  Get camera configuration: cam short name. |
 | -gs, --get-status         | Get Blue Iris status: signal, active profile and schedule. |
 | -h, --help                 | Show help. |

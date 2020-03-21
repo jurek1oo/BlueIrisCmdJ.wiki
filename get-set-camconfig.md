@@ -1,16 +1,17 @@
-# -gcc, --get-camconfig <arg>
+# -gcc, --get-camconfig  &lt;arg&gt; 
 
 Get camera configuration, where <arg> is camera short name.
 
-# -scc, --set-camconfig <arg>
+# -scc, --set-camconfig  &lt;arg&gt; 
 
 Set camconfig for given camera short name. Json with parameters need to be provide with --json option.
 
-# -j, --json <arg>
+# -j, --json  &lt;arg&gt; 
 
 Json with parameters to be set by --set-camconfig option. Example of json:
 
-#### { "reset":false,"enable":true,"pause":0,"motion":true,"schedule":true,"ptzcycle":true, "ptzevents":true,"alerts":0"record":2}
+#### '{ "reset":false,"enable":true,"pause":0,"motion":true,"schedule":true,"ptzcycle":true, "ptzevents":true,"alerts":0"record":2}'
+
 | Element | Value | Description |
 |:-------|:-----------------|:-------------------------|
 |reset | true | reset the camera |

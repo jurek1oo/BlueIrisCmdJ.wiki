@@ -24,7 +24,7 @@ Both options (--ptz-cam and --ptz-button) need to be present, if one of them is 
 
 # Example Use
 
-This will pan camera Ceiling1 left:
+* This will pan camera Ceiling1 left:
 
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --ptz-cam Ceiling1 --ptz-button 0
 

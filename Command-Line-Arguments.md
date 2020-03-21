@@ -20,7 +20,7 @@
 | [-lc, --list-cams](cams-list)               |  List all available cameras. |
 | [-lf, --log-file  &lt;arg&gt;](log-file-level)|  log file name, eg. /home/jurek/log/myLog.log. |
 | [-ll, --log-level &lt;arg&gt;](log-file-level)| Log levels: error, info, debug or trace. |
-| -lp, --list-profiles           |  List all available profiles. |
+| [-lp, --list-profiles](profiles-list)       |  List all available profiles. |
 | -lsch, --list-schedules        |  List all available schedules. |
 | -p, --password &lt;arg&gt; | Password to use when connecting. |
 | [-ptzbutton, --ptz-button &lt;arg&gt; ](ptz) |  PTZ Button Number: ptz-button to send to cam |

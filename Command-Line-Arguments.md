@@ -15,8 +15,8 @@
 | -h, --help                 | Show help. |
 | -host, --host &lt;arg&gt; | Blue Iris host to connect to. |
 | [-j, --jason &lt;arg&gt; ](get-set-camconfig)| Json for set-camconfig option. |
-| [-la, --list-alerts &lt;arg&gt; ](list-alerts) | List alerts for camera short name. All cameras if arg is omitted. |
-| [-lad, --list-alerts-date &lt;arg&gt; ](list-alerts) | List alerts from date (sql type) yyyy-mm-dd hh:mm e.g. 2020-03-27 23:05 |
+| [-la, --list-alerts &lt;arg&gt; ](alerts-list) | List alerts for camera short name. All cameras if arg is omitted. |
+| [-lad, --list-alerts-date &lt;arg&gt; ](alerts-list) | List alerts from date (sql type) yyyy-mm-dd hh:mm e.g. 2020-03-27 23:05 |
 | -lc, --list-cams               |  List all available cameras. |
 | [-lf, --log-file  &lt;arg&gt;] (log-file-level)|  log file name, eg. /home/jurek/log/myLog.log. |
 | [-ll, --log-level &lt;arg&gt;] (log-file-level)| Log levels: error, info, debug or trace. |

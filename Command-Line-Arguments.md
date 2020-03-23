@@ -2,8 +2,8 @@
 ### usage: BluIrisCmdJ 
 |                                          Short Version         |
 |:----------------------------------------------------------------------------|
-|[[-ad](alerts-delete)] [[-al <arg>](alerts-list)] [[-ald <arg>](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cr](cams-reset-stats)] [[-h]](help)  [[-host <arg>](host)] | [[-j <arg>](camconfig-get-set)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [-p <arg>]  [-pl] 
-| [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-stg](status-get-set)] [[-sts](status-get-set)] [-t <arg>] [-u <arg>] [[-v](version)] |
+|[[-ad](alerts-delete)] [[-al <arg>](alerts-list)] [[-ald <arg>](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cr](cams-reset-stats)] [[-h]](help)  [[-host <arg>](host)] | [[-j <arg>](camconfig-get-set)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [[-p <arg>](password)]  [-pl] 
+| [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-stg](status-get-set)] [[-sts](status-get-set)] [-t <arg>] [[-u <arg>](user)] [[-v](version)] |
 
 ***
 
@@ -17,11 +17,11 @@
 | [-cl, --cams-list](cams-list)               |  List all available cameras. |
 | [-cr, --cams-reset-stats](cams-reset-stats) |   Reset statistics of for all cameras. |
 | [-h, --help](help)                 | Show help. |
-| [-host, --host](host) &lt;arg&gt; | Blue Iris host to connect to. |
+| [-host, --host &lt;arg&gt;](host) | Blue Iris host to connect to. |
 | [-j, --json &lt;arg&gt; ](camconfig-get-set)| Json for --camconfig-set and --status-set options. |
 | [-lf, --log-file  &lt;arg&gt;](log-file-level)|  log file name, eg. /home/jurek/log/myLog.log. |
 | [-ll, --log-level &lt;arg&gt;](log-file-level)| Log levels: error, info, debug or trace. |
-| -p, --password &lt;arg&gt; | Password to use when connecting. |
+| [-p, --password &lt;arg&gt;](password) | Password to use when connecting. |
 | [-pl, --profiles-list](profiles-list)       |  List all available profiles. |
 | [-ptzb, --ptz-button &lt;arg&gt; ](ptz) |  PTZ Button Number: ptz-button to send to cam |
 | [-ptzc, --ptz-cam &lt;arg&gt; ](ptz)   |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
@@ -29,7 +29,7 @@
 | [-stg, --status-get](status-get-set)        | Get Blue Iris status: signal, active profile and schedule. |
 | [-sts, --status-set](status-get-set)        | Set Blue Iris status: signal, active profile and schedule. Use -json. |
 | -t, --trigger &lt;arg&gt; |    Trigger camera: camera-short-name. |
-| -u, --user &lt;arg&gt; |     User to use when connecting. |sql
+| [-u, --user &lt;arg&gt;](user) |     User to use when connecting. |sql
 | [-v, --version](version)              |     show BlueIrisCmdJ version. |sql
 
 ***

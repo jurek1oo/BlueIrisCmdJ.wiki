@@ -1,8 +1,8 @@
-# -gcc, --get-camconfig  &lt;arg&gt; 
+# -ccg, --camconfig-get  &lt;arg&gt; 
 
 Get camera configuration, where &lt;arg&gt; is camera short name.
 
-# -scc, --set-camconfig  &lt;arg&gt; 
+# -ccs, --camconfig-set  &lt;arg&gt; 
 
 Set camconfig for given &lt;arg&gt; camera short name. Json with parameters need to be provide with --json option.
 
@@ -33,9 +33,9 @@ You do not need to send all elements in the json. Json with only a few values (o
 
 * This will give you camconfig for camera Ceiling1:
 
-#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --get-camconfig Ceiling1
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --camconfig-get Ceiling1
 
 * This will disable camera Ceiling1:
 
-#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --set-camconfig Ceiling1 --json {"enable":false}
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --camconfig-set Ceiling1 --json {"enable":false}
 

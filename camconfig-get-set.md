@@ -10,7 +10,7 @@ Set camconfig for given &lt;arg&gt; camera short name. Json with parameters need
 
 Json with parameters to be set by --set-camconfig option. Example of json &lt;arg&gt;:
 
-#### '{ "reset":false,"enable":true,"pause":0,"motion":true,"schedule":true,"ptzcycle":true, "ptzevents":true,"alerts":0"record":2}'
+#### {"reset":false,"enable":true,"pause":0,"motion":true,"schedule":true,"ptzcycle":true, "ptzevents":true,"alerts":0"record":2}
 
 You do not need to send all elements in the json. Json with only a few values (or one) is valid. You need to enclose the json in quotes on command line.
 

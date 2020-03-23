@@ -8,7 +8,7 @@ List Help for all commands.
 
 * This will help:
 
-#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --help
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar --help
 
 * This listing may not be up to date 
 

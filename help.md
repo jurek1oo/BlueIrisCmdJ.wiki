@@ -10,7 +10,8 @@ List Help for all commands.
 
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --help
 
---------------- This listing may not be up to date ----------------------------------
+***************** This listing may not be up to date *******************************
+
 usage: BluIrisCmdJ [-ad] [-al <arg>] [-ald <arg>] [-ccg <arg>] [-ccs <arg>]
        [-cl] [-cr] [-h] [-host <arg>] [-j <arg>] [-lf <arg>] [-ll <arg>] [-p
        <arg>] [-pl] [-ptzb <arg>] [-ptzc <arg>] [-schl] [-stg] [-sts] [-t <arg>]
@@ -45,6 +46,7 @@ usage: BluIrisCmdJ [-ad] [-al <arg>] [-ald <arg>] [-ccg <arg>] [-ccs <arg>]
  -t,--trigger <arg>              Trigger camera: camera-short-name.
  -u,--user <arg>                 User to use when connecting.
  -v,--version                    show BlueIrisCmdJ version.
+
 ----------------------------------
 
 PTZ Numbers:
@@ -59,5 +61,7 @@ PTZ Numbers:
 #27..33: Contrast 0-6
 #34..35: IR on, off
 #101..120: Go to preset position 1..20
---------------- This listing may not be up to date ----------------------------------
+
+***************** This listing may not be up to date *******************************
+
 

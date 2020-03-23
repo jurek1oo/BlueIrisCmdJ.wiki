@@ -18,7 +18,7 @@
 | -cr, --cams-reset-stats |   Reset statistics of for all cameras. |
 | -h, --help                 | Show help. |
 | -host, --host &lt;arg&gt; | Blue Iris host to connect to. |
-| [-j, --jason &lt;arg&gt; ](camconfig-get-set)| Json for --camconfig-set and --status-set option. |
+| [-j, --json &lt;arg&gt; ](camconfig-get-set)| Json for --camconfig-set and --status-set option. |
 | [-lf, --log-file  &lt;arg&gt;](log-file-level)|  log file name, eg. /home/jurek/log/myLog.log. |
 | [-ll, --log-level &lt;arg&gt;](log-file-level)| Log levels: error, info, debug or trace. |
 | -p, --password &lt;arg&gt; | Password to use when connecting. |

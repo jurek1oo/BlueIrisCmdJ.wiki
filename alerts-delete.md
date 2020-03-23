@@ -1,4 +1,4 @@
-# -da, --delete-alerts
+# -a, --alerts-delete
  	
 Delete all alerts in BI system.
 
@@ -6,4 +6,4 @@ Delete all alerts in BI system.
 
 * This will delete all alerts in BlueIris system:
 
-#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --delete-alerts
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --alerts-delete

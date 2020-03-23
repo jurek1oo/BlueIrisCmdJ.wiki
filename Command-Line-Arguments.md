@@ -25,7 +25,7 @@
 | [-pl, --profiles-list](profiles-list)       |  List all available profiles. |
 | [-ptzb, --ptz-button &lt;arg&gt; ](ptz) |  PTZ Button Number: ptz-button to send to cam |
 | [-ptzc, --ptz-cam &lt;arg&gt; ](ptz)   |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
-| (-schl, --schedules-list](schedules-list)       |  List all available schedules. |
+| [-schl, --schedules-list](schedules-list)       |  List all available schedules. |
 | [-stg, --status-get](status-get-set)        | Get Blue Iris status: signal, active profile and schedule. |
 | [-sts, --status-set](status-get-set)        | Set Blue Iris status: signal, active profile and schedule. Use -json. |
 | [-t, --trigger &lt;arg&gt;](trigger) |    Trigger camera: camera-short-name. |

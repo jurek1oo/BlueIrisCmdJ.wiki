@@ -30,21 +30,16 @@ usage: BluIrisCmdJ [-ad] [-al <arg>] [-ald <arg>] [-ccg <arg>] [-ccs <arg>]
 * -cr,--cams-reset-stats          Reset statistics of for all cameras.
 * -h,--help                       show help.
 * -host,--host <arg>              Blue Iris host to connect to.
-* -j,--json <arg>                 Json for options: -camconfig-set or
-*                                -status-set. Check project Github wiki for
-                                 help.
+* -j,--json <arg>                 Json for options: -camconfig-set or -status-set. Check project Github wiki for  help.
 * -lf,--log-file <arg>            log file name, eg. /temp/BlueIrisCmdJ.log.
 * -ll,--log-level <arg>           Log level: error, info, debug or trace.
 * -p,--password <arg>             Password to use when connecting.
 * -pl,--profiles-list             List all available profiles.
 * -ptzb,--ptz-button <arg>        PTZ Button Number: ptz-button to send to cam
-* -ptzc,--ptz-cam <arg>           PTZ camera-short-name to send PTZ Button
-                                 Number: ptz-button to.
+* -ptzc,--ptz-cam <arg>           PTZ camera-short-name to send PTZ Button, Number: ptz-button to.
 * -schl,--schedules-list          List all avaiable schedules.
-* -stg,--status-get               Get Blue Iris status: signal, active profile
-                                 and schedule
-* -sts,--status-set               Set Blue Iris status: signal, active profile
-                                 or/and schedule. Use -json.
+* -stg,--status-get               Get Blue Iris status: signal, active profile and schedule
+* -sts,--status-set               Set Blue Iris status: signal, active profile or/and schedule. Use -json.
 * -t,--trigger <arg>              Trigger camera: camera-short-name.
 * -u,--user <arg>                 User to use when connecting.
 * -v,--version                    show BlueIrisCmdJ version.
@@ -52,17 +47,17 @@ usage: BluIrisCmdJ [-ad] [-al <arg>] [-ald <arg>] [-ccg <arg>] [-ccs <arg>]
 ----------------------------------
 
 PTZ Numbers:
-#0: Pan left#1: Pan right
-#2: Tilt up
-#3: Tilt down
-#4: Center or home (if supported by camera)
-#5: Zoom in
-#6: Zoom out
-#8..10: Power mode, 50, 60, or outdoor
-#11..26: Brightness 0-15
-#27..33: Contrast 0-6
-#34..35: IR on, off
-#101..120: Go to preset position 1..20
+* #0: Pan left#1: Pan right
+* #2: Tilt up
+* #3: Tilt down
+* #4: Center or home (if supported by camera)
+* #5: Zoom in
+* #6: Zoom out
+* #8..10: Power mode, 50, 60, or outdoor
+* #11..26: Brightness 0-15
+* #27..33: Contrast 0-6
+* #34..35: IR on, off
+* #101..120: Go to preset position 1..20
 
 * This listing may not be up to date
 

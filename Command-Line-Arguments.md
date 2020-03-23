@@ -15,7 +15,7 @@
 | [-ccg, --camconfig-get &lt;arg&gt;](camconfig-get-set)|  Get camera configuration: cam short name. |
 | [-ccs, --camconfig-set &lt;arg&gt;](camconfig-get-set)|  Set camera configuration: cam short name. Use -json.|
 | [-cl, --cams-list](cams-list)               |  List all available cameras. |
-| -cr, --cams-reset-stats  &lt;arg&gt; |    Reset statistics of for all cameras. |
+| -cr, --cams-reset-stats |   Reset statistics of for all cameras. |
 | -h, --help                 | Show help. |
 | -host, --host &lt;arg&gt; | Blue Iris host to connect to. |
 | [-j, --jason &lt;arg&gt; ](camconfig-get-set)| Json for --camconfig-set and --status-set option. |

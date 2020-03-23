@@ -3,7 +3,7 @@
 |                                          Short Version         |
 |:----------------------------------------------------------------------------|
 |[[-ad](alerts-delete)] [[-al <arg>](alerts-list)] [[-ald <arg>](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cr](cams-reset-stats)] [[-h]](help)  [-host <arg>] | [[-j <arg>](camconfig-get-set)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [-p <arg>]  [-pl] 
-| [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-stg](status-get-set)] [[-sts](status-get-set)] [-t <arg>] [-u <arg>] [[-v](version) |
+| [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-stg](status-get-set)] [[-sts](status-get-set)] [-t <arg>] [-u <arg>] [[-v](version)] |
 
 ***
 

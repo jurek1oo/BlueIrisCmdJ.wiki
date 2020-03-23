@@ -24,8 +24,7 @@ usage: BluIrisCmdJ [-ad] [-al <arg>] [-ald <arg>] [-ccg <arg>] [-ccs <arg>]
 * -ald,--alerts-list-date <arg>   List alerts from date (sql type) yyyy-mm-dd
                                  hh:mm e.g. 2020-03-27 23:05
 * -ccg,--camconfig-get <arg>      Get camera configuration: cam short name.
-* -ccs,--camconfig-set <arg>      Get camera configuration: cam short name. Use
-*                                 -json.
+* -ccs,--camconfig-set <arg>      Get camera configuration: cam short name. Use -json.
 * -cl,--cams-list                 List all avaiable cameras.
 * -cr,--cams-reset-stats          Reset statistics of for all cameras.
 * -h,--help                       show help.

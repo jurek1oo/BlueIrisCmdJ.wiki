@@ -2,7 +2,7 @@
 ### usage: BluIrisCmdJ 
 |                                          Short Version         |
 |:----------------------------------------------------------------------------|
-|[[-ad](alerts-delete)] [[-al <arg>](alerts-list)] [[-ald <arg>](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [-cr] [-h] [-host <arg>] | [[-j <arg>](camconfig-get-set)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [-p <arg>]  [-pl] 
+|[[-ad](alerts-delete)] [[-al <arg>](alerts-list)] [[-ald <arg>](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cr](cams-reset-stats)] [-h] [-host <arg>] | [[-j <arg>](camconfig-get-set)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [-p <arg>]  [-pl] 
 | [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-stg](status-get-set)] [[-sts](status-get-set)] [-t <arg>] [-u <arg>] [-v] |
 
 ***
@@ -15,7 +15,7 @@
 | [-ccg, --camconfig-get &lt;arg&gt;](camconfig-get-set)|  Get camera configuration: cam short name. |
 | [-ccs, --camconfig-set &lt;arg&gt;](camconfig-get-set)|  Set camera configuration: cam short name. Use -json.|
 | [-cl, --cams-list](cams-list)               |  List all available cameras. |
-| -cr, --cams-reset-stats |   Reset statistics of for all cameras. |
+| [-cr, --cams-reset-stats](cams-reset-stats) |   Reset statistics of for all cameras. |
 | -h, --help                 | Show help. |
 | -host, --host &lt;arg&gt; | Blue Iris host to connect to. |
 | [-j, --json &lt;arg&gt; ](camconfig-get-set)| Json for --camconfig-set and --status-set options. |

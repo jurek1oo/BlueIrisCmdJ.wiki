@@ -50,7 +50,7 @@ What I get  back is:
 
 | |
 |:-----------|
-|   }, { |
+| }, { |
 
      "optionDisplay": "+All cameras cycle", |
      "optionValue": "@Index", |
@@ -77,11 +77,10 @@ What I get  back is:
      "error": "", |
      "isMotion": false, |
      "isTriggered": false |
-  }, |
-  { |
 
 | |
 |:-----------|
+| }, { |
 
    "optionDisplay": "+home", |
      "optionValue": "home", |
@@ -114,12 +113,10 @@ What I get  back is:
      "newalerts": 8, |
      "lastalert": 116177991, |
      "alertutc": 1582633612 |
-|   }, |
-|   { |
 
 | |
 |:-----------|
-
+| }, { |
 
      "optionDisplay": "Ceiling1", |
      "optionValue": "Ceiling1", |
@@ -157,12 +154,10 @@ What I get  back is:
      "nClips": 17, |
      "nNoSignal": 110, |
      "error": "" |
-   }, |
-   { |
 
 | |
 |:-----------|
-
+| }, { |
 
      "optionDisplay": "Front-Watashi", |
      "optionValue": "Front-Watashi", |
@@ -200,5 +195,4 @@ What I get  back is:
      "nClips": 208, |
      "nNoSignal": 2075, |
      "error": "" |
-   } |
- ] |
+|   }  ] |

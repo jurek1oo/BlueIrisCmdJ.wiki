@@ -49,6 +49,10 @@ What I get  back is:
      "alertutc": 0 |
    }, |
    { |
+
+| |
+|:-----------|
+
      "optionDisplay": "+All cameras cycle", |
      "optionValue": "@Index", |
      "type": 4, |
@@ -74,12 +78,12 @@ What I get  back is:
      "error": "", |
      "isMotion": false, |
      "isTriggered": false |
-| |
-|:-----------|
   }, |
   { |
+
 | |
 |:-----------|
+
    "optionDisplay": "+home", |
      "optionValue": "home", |
      "FPS": 10.00, |
@@ -113,7 +117,12 @@ What I get  back is:
      "alertutc": 1582633612 |
 |   }, |
 |   { |
-|     "optionDisplay": "Ceiling1", |
+
+| |
+|:-----------|
+
+
+     "optionDisplay": "Ceiling1", |
      "optionValue": "Ceiling1", |
      "active": true, |
      "FPS": 25.27, |
@@ -151,6 +160,11 @@ What I get  back is:
      "error": "" |
    }, |
    { |
+
+| |
+|:-----------|
+
+
      "optionDisplay": "Front-Watashi", |
      "optionValue": "Front-Watashi", |
      "active": true, |

@@ -47,11 +47,10 @@ What I get  back is:
      "newalerts": 0, |
      "lastalert": -1, |
      "alertutc": 0 |
-   }, |
-   { |
 
 | |
 |:-----------|
+|   }, { |
 
      "optionDisplay": "+All cameras cycle", |
      "optionValue": "@Index", |

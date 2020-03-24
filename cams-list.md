@@ -15,13 +15,13 @@ What I get  back is:
 |:------ |
 |  [ |
 |    { |
-|     "optionDisplay": "+All cameras", |
-|     "optionValue": "Index", |
-|     "FPS": 10.00, |
-|     "isMotion": false, |
-|     "isTriggered": false, |
-|     "xsize": 2, |
-|     "ysize": 1, |
+     "optionDisplay": "+All cameras", |
+     "optionValue": "Index", |
+     "FPS": 10.00, |
+     "isMotion": false, |
+     "isTriggered": false, |
+     "xsize": 2, |
+     "ysize": 1, |
 |     "width": 1280, |
 |    "height": 480, |
 |     "audio": true, |
@@ -73,9 +73,12 @@ What I get  back is:
 |     "error": "", |
 |     "isMotion": false, |
 |     "isTriggered": false |
-|   }, |
-|   { |
-|    "optionDisplay": "+home", |
+| |
+|:-----------|
+*   }, |
+*   { |
+|:-----------|
+    "optionDisplay": "+home", |
      "optionValue": "home", |
      "FPS": 10.00, |
      "isMotion": false, |

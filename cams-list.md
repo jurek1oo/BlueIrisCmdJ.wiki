@@ -77,12 +77,11 @@ What I get  back is:
      "error": "", |
      "isMotion": false, |
      "isTriggered": false |
-
 | |
 |:-----------|
 | }, { |
 
-   "optionDisplay": "+home", |
+     "optionDisplay": "+home", |
      "optionValue": "home", |
      "FPS": 10.00, |
      "isMotion": false, |

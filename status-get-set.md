@@ -16,7 +16,7 @@ Json with parameters to be set by --status-set option. Example of json &lt;arg&g
 * Profile 0-7 ( in my BI system, 1 - AtHome, 2 - OnTheRoad).
 * Schedule - Default, plus any new names you added to BI.
 
-You NEED to have single quotes '' around json. If you do not, the double quotes around element names "signal" are stripped bu cli. 
+You NEED to have single quotes '' around json. If you do not, the double quotes around element names .g. "signal" are stripped by cli. 
 
 You do not need to send all elements in the json. Json with only a few elements (or one) is valid as well. 
 

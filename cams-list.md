@@ -75,7 +75,7 @@ What I get  back is:
 |     "isTriggered": false |
 |   }, |
 |   { |
-|     "optionDisplay": "+home", |
+|    "optionDisplay": "+home", |
      "optionValue": "home", |
      "FPS": 10.00, |
      "isMotion": false, |
@@ -106,9 +106,9 @@ What I get  back is:
      "newalerts": 8, |
      "lastalert": 116177991, |
      "alertutc": 1582633612 |
-   },
+   }, |
    { |
-     "optionDisplay": "Ceiling1",
+     "optionDisplay": "Ceiling1", |
      "optionValue": "Ceiling1", |
      "active": true, |
      "FPS": 25.27, |

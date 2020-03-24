@@ -11,11 +11,11 @@ List all available cameras in the BlueIris system.
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --cams-list
 
 What I get  back is:
- [  { 
+
 
 | |
 |:-----------|
-
+| [  { |
     "optionDisplay": "+All cameras", |
      "optionValue": "Index", |
      "FPS": 10.00, |

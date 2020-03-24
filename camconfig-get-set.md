@@ -41,3 +41,6 @@ You do not need to send all elements in the json. Json with only a few elements 
 
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --camconfig-set Ceiling1 --json {"enable":false}
 
+# Comment
+
+This is a strange one. You can set camera enable status to 0 or 1 (false and true). How ever you do not get enable status in returning json (camconfig-get). On BI screen you can see the set command works, as the cam is disabled/enabled. I still have to figure out, how to get this info via http.

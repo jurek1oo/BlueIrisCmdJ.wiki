@@ -11,74 +11,76 @@ List all available cameras in the BlueIris system.
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --cams-list
 
 What I get  back is:
-|  data  |
-|:------ |
-|  [ |
-|    { |
-     "optionDisplay": "+All cameras", |
+ [  { 
+
+| |
+|:-----------|
+
+    "optionDisplay": "+All cameras", |
      "optionValue": "Index", |
      "FPS": 10.00, |
      "isMotion": false, |
      "isTriggered": false, |
      "xsize": 2, |
      "ysize": 1, |
-|     "width": 1280, |
-|    "height": 480, |
-|     "audio": true, |
-|     "group": [ |
-|       "Ceiling1", |
-|       "Front-Watashi" |
-|     ], |
-|     "rects": [ |
-|       [ |
-|         80, |
-|         0, |
-|         720, |
-|         480 |
-|       ], |
-|       [ |
-|         880, |
-|         0, |
-|         1200, |
-|         480 |
-|      ] |
-|     ],
-|     "newalerts": 0, |
-|     "lastalert": -1, |
-|     "alertutc": 0 |
-|   }, |
-|   { |
-|     "optionDisplay": "+All cameras cycle", |
-|     "optionValue": "@Index", |
-|     "type": 4, |
-|     "FPS": 10.00, |
-|     "color": 0, |
-|     "ptz": false, |
-|     "audio": true, |
-|     "width": 1280, |
-|     "height": 480, |
-|     "isEnabled": true, |
-|     "isOnline": true, |
-|     "profile": 1, |
-|     "pause": 0, |
-|     "isPaused": false, |
-|     "isRecording": false, |
-|     "isYellow": false, |
-|     "isNoSignal": false, |
-|     "isAlerting": false, |
-|     "nAlerts": 0, |
-|     "nTriggers": 0, |
-|     "nClips": 0, |
-|     "nNoSignal": 0, |
-|     "error": "", |
-|     "isMotion": false, |
-|     "isTriggered": false |
+     "width": 1280, |
+    "height": 480, |
+     "audio": true, |
+     "group": [ |
+       "Ceiling1", |
+       "Front-Watashi" |
+     ], |
+     "rects": [ |
+       [ |
+         80, |
+         0, |
+         720, |
+         480 |
+       ], |
+       [ |
+         880, |
+         0, |
+         1200, |
+         480 |
+      ] |
+     ],
+     "newalerts": 0, |
+     "lastalert": -1, |
+     "alertutc": 0 |
+   }, |
+   { |
+     "optionDisplay": "+All cameras cycle", |
+     "optionValue": "@Index", |
+     "type": 4, |
+     "FPS": 10.00, |
+    "color": 0, |
+     "ptz": false, |
+     "audio": true, |
+     "width": 1280, |
+     "height": 480, |
+     "isEnabled": true, |
+     "isOnline": true, |
+     "profile": 1, |
+     "pause": 0, |
+     "isPaused": false, |
+     "isRecording": false, |
+     "isYellow": false, |
+     "isNoSignal": false, |
+     "isAlerting": false, |
+     "nAlerts": 0, |
+    "nTriggers": 0, |
+     "nClips": 0, |
+     "nNoSignal": 0, |
+     "error": "", |
+     "isMotion": false, |
+     "isTriggered": false |
 | |
 |:-----------|
-*   }, |
-*   { |
+  }, |
+  { |
+| |
 |:-----------|
-    "optionDisplay": "+home", |
+   "optionDisplay": "+home", |
      "optionValue": "home", |
      "FPS": 10.00, |
      "isMotion": false, |

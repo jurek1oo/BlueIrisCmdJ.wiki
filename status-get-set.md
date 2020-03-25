@@ -13,8 +13,8 @@ Json with parameters to be set by --status-set option. Example of json &lt;arg&g
 #### '{"signal":1,"profile":1,"schedule":"Default"}'
 
 * Signal 0 - red, 1 - green, 2 - yellow.
-* Profile 0-7 ( in my BI system, 1 - AtHome, 2 - OnTheRoad).
-* Schedule - Default, plus any new names you added to BI.
+* Profile 0-7 (in my BI system: 1 - AtHome, 2 - OnTheRoad).
+* Schedule - Default, plus any new names you added to BI System.
 
 You NEED to have single quotes '' around json. If you do not, the double quotes around element names .g. "signal" are stripped by cli. 
 

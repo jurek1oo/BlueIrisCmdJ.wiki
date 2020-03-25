@@ -12,6 +12,8 @@ Json with parameters to be set as well, if you using --camconfig-set option. Exa
 
 #### '{"reset":false,"enable":true,"pause":0,"motion":true,"schedule":true,"ptzcycle":true, "ptzevents":true,"alerts":0"record":2}'
 
+"reset" can be set to true or 1, or false - 0. Both numbers and text work. The same with "enable" and "motion" elements.
+
 You NEED to have single quotes '' around json. If you do not, the double quotes around element names e.g. "reset" are stripped by cli. 
 
 You do not need to send all elements in the json. Json with only a few elements (or one) is valid. 

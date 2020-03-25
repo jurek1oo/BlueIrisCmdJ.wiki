@@ -4,7 +4,7 @@ Get status: signal, active profile, active schedule.
 
 # -sts, --status-set 
 
-Set status with json parameters need to be provide. Use --json option.
+Set signal, active profile, active schedule, with parameters in json. Use --json option.
 
 # -j, --json  &lt;arg&gt; 
 

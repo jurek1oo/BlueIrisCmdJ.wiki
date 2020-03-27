@@ -6,7 +6,7 @@ List alerts for camera short name passed as argument. Optional argument is cam-s
 
 # -ald, --alerts-list-date &lt;arg&gt; 	
 
-List alerts from the [date / time SQL date format](date-time-format) e.g. 2020-03-27 23:05.
+List alerts from the [date / time SQL date format](date-time-format) e.g. 2020-03-27 23:05:00.
 Once you specify --list-alerts-date option, you have to provide argument as the date/time parameter. Alerts are listed for camera specified in --list-alerts option.
 
 If you omit the --alerts-list-date option, you get alerts for all the time, in the BlueIris system, restricted by --alerts-list cam-short-name. 

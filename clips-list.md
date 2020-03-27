@@ -45,6 +45,38 @@ You do not need to send all elements in the json. Json with only a few elements 
 
 ### [Check Date / Time Format](date-time-format)
 
+* An example output:
+```
+{
+"camera":"Front-Watashi"
+"path":"@112890754.bvr"
+"offset":0
+"date":1585128548
+"localdatetime":2020-03-25T16:29:08
+"color":8151097
+"flags":0
+"res":"720x1280"
+"msec":10284
+"filesize":"11sec (1.17M)"
+"filetype":"bvr H264 Stored"
+}
+,
+{
+"camera":"Front-Watashi"
+"path":"@112884127.bvr"
+"offset":0
+"date":1585128541
+"localdatetime":2020-03-25T16:29:01
+"color":8151097
+"flags":0
+"res":"720x1280"
+"msec":604
+"filesize":"01sec (115K)"
+"filetype":"bvr H264 Stored"
+}
+```
+The "localdatetime":2020-03-25T16:29:01 is the app translation of the epoch seconds from 1970-01-01 00:00:00 to the system local timezone date.
+
 # Comment
 
 This is another strange one. Somehow BI returns all clips, despite the limit of startdate and enddate in the request json parameters. To solve the issue, I check in the app, the clip creation date and if it is not within the period, I ignore it. 

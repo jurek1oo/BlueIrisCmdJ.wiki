@@ -23,7 +23,7 @@ You do not need to send all elements in the json. Json with only a few elements 
 
 # Example Use
 
-* This will give list all the clips in BI system:
+* This will give you list of all the clips in BI system:
 
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --clips-list
 
@@ -47,10 +47,12 @@ You do not need to send all elements in the json. Json with only a few elements 
 
 The date / time is in SQL date format, yyyy-MM-dd hh:mm:ss e.g. 2020-03-27 23:05:59.
 The time part of the argument may be omitted, 00:00:00 time is assumed. Hence valid date/times are:
-2020-03-27 -> 2020-03-27 00:00:00
-2020-03-27 23 -> 2020-03-27 23:00:00
-2020-03-27 23:45 -> 2020-03-27 23:45:00
-2020-03-27 23:45:15 -> 2020-03-27 23:45:15
+| value entered | used value |
+|:-------|:-----------------|
+| 2020-03-27 |  2020-03-27 00:00:00 |
+| 2020-03-27 23 |  2020-03-27 23:00:00 |
+| 2020-03-27 23:45 |  2020-03-27 23:45:00 |
+| 2020-03-27 23:45:15 |  2020-03-27 23:45:15 |
 
 24 hours clock is used. Your local Java time zone is used. if Blue Iris runs on system with different time zone, you can specify Java time zone on the command line.
 

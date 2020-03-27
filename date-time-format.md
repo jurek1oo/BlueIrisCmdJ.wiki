@@ -12,6 +12,8 @@ The time part of the argument may be omitted, 00:00:00 time is assumed. Hence th
 | 2020-03-27 23 |  2020-03-27 23:00:00 |
 | 2020-03-27 23:45 |  2020-03-27 23:45:00 |
 | 2020-03-27 23:45:15 |  2020-03-27 23:45:15 |
+| 2020-03 |  Not valid. You get error message: date has to be 10 chars long. |
+| 2020-3-1 |  Not valid. You get error message: date has to be 10 chars long. |
 
 Your local Java default time zone is used. If Blue Iris runs on system with different time zone, you can specify Java time zone on the command line.
 

@@ -13,7 +13,7 @@
 | [-al, --alerts-list &lt;arg&gt; ](alerts-list) | List alerts for camera short name. All cameras if arg is omitted. |
 | [-ald, --alerts-list-date &lt;arg&gt; ](alerts-list) | List alerts from date [(sql type)](date-time-format) yyyy-MM-dd hh:mm:ss e.g. 2020-03-27 23:05:00 |
 | [-ccg, --camconfig-get &lt;arg&gt;](camconfig-get-set)|  Get camera configuration: cam short name. |
-| [-ccs, --camconfig-set &lt;arg&gt;](camconfig-get-set)|  Set camera configuration: cam short name. Use -json.|
+| [-ccs, --camconfig-set &lt;arg&gt;](camconfig-get-set)|  Set camera configuration: cam short name. Use --json.|
 | [-cl, --cams-list](cams-list)               |  List all available cameras. |
 | [-cll, --clips-list](clips-list)            |  List clips in NEW folder. Use -json to specify parameters. |
 | [-cr, --cams-reset-stats](cams-reset-stats) |   Reset statistics of for all cameras. |
@@ -28,7 +28,7 @@
 | [-ptzc, --ptz-cam &lt;arg&gt; ](ptz)   |     PTZ camera-short-name to send PTZ Button Number: ptz-button to. |
 | [-schl, --schedules-list](schedules-list)       |  List all available schedules. |
 | [-stg, --status-get](status-get-set)        | Get Blue Iris status: signal, active profile and schedule. |
-| [-sts, --status-set](status-get-set)        | Set Blue Iris status: signal, active profile and schedule. Use -json. |
+| [-sts, --status-set](status-get-set)        | Set Blue Iris status: signal, active profile and schedule. Use --json. |
 | [-t, --trigger &lt;arg&gt;](trigger) |    Trigger camera: camera-short-name. |
 | [-u, --user &lt;arg&gt;](user) |     User to use when connecting. |
 | [-v, --version](version)              |     show BlueIrisCmdJ version. |

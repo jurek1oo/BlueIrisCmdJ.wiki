@@ -48,6 +48,7 @@ You do not need to send all elements in the json. Json with only a few elements 
 This is a strange one. You can set camera enable status to 0 or 1 (false and true). How ever you do not get enable status in returning json (camconfig-get). On BI screen you can see the set command works, as the cam is disabled/enabled. I still have to figure out, how to get this info via http.
 
 Here is what you get from BI after you send '{"enable": 1}' json:
+```
 {
   "result": "success",
   "session": "3b2873501b1d685863782e5072d46882",
@@ -79,4 +80,4 @@ Here is what you get from BI after you send '{"enable": 1}' json:
     "record": 2
   }
 }
-
+```

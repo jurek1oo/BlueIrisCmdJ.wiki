@@ -10,6 +10,6 @@ List all profiles in the BlueIris system.
 
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --profiles-list
 
-In my BI system I get:
+In my BI system I get 0-7 profiles:
 
 #### profiles list: 8 : Profiless: [Inactive, AtHome, OnTheRoad, Profile 3, Profile 4, Profile 5, Profile 6, Profile 7]

@@ -19,7 +19,7 @@ You do not need to send all elements in the json. Json with only a few elements 
 |camera | "Ceiling1"| camera short name, for all cameras, omit this element or use "index".|
 |startdate | "2020-03-01 00:00:00"  | List clips recorded after the date/time. If you omit "startdate", 1970-01-01 is used. |
 |enddate | "2020-03-27 22:59:50"  | List clips recorded before the date/time. If you omit "enddate", the current system date / time is used. |
-| tiles | false | List only one clip per date. |
+| tiles | false | List only one clip per day. |
 
 # Example Use
 

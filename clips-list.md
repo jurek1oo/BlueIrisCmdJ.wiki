@@ -45,4 +45,8 @@ You do not need to send all elements in the json. Json with only a few elements 
 
 ### [Check Date / Time Format](date-time-format)
 
+# Comment
+
+This is another strange one. Somehow BI returns all clips, despite limit of startdate and enddate parameters. To solve the issue, I check in app, the clip creation date and if it is not within the period, I ignore it. 
+
 ***

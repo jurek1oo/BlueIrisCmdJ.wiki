@@ -47,6 +47,6 @@ You do not need to send all elements in the json. Json with only a few elements 
 
 # Comment
 
-This is another strange one. Somehow BI returns all clips, despite limit of startdate and enddate parameters. To solve the issue, I check in app, the clip creation date and if it is not within the period, I ignore it. 
+This is another strange one. Somehow BI returns all clips, despite the limit of startdate and enddate in the request json parameters. To solve the issue, I check in the app, the clip creation date and if it is not within the period, I ignore it. 
 
 ***

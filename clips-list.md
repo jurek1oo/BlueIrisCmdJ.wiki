@@ -14,7 +14,7 @@ You NEED to have single quotes '' around json. If you do not, the double quotes 
 
 You do not need to send all elements in the json. Json with only a few elements (or one) is valid. 
 
-| Element | Value | Description |
+| Element | Value e.g. | Description |
 |:-------|:-----------------|:-------------------------|
 |camera | "Ceiling1"| camera short name, for all cameras, omit this element or use "index".|
 |startdate | "2020-03-01 00:00:00"  | List clips recorded after the date/time. If you omit start date, 1970-01-01 is used. |

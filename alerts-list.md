@@ -40,6 +40,6 @@ If startdate name element is omitted in json, you get alerts for all the the tim
 
 * This will give you alerts for Ceiling1 camera recorded after 11 PM 5 minutes, 2020 March 27.
 
-#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --al Ceiling1 -ald "2020-03-27 23:05:00"
+#### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password -al -j '{"camera":"Ceiling1","startdate":"2020-03-27 23:05:00"}'
 
 ***

@@ -1,6 +1,6 @@
-# -al, --alerts-list &lt;arg&gt; 	
+# -al, --alerts-list 	
 
-List alerts for camera short name passed as argument. Optional argument is cam-short-name. If camera name argument is omitted, you get alerts for all the cameras in the BlueIris system. 
+List alerts. Optional argument is --json with cam-short-name and startdate. 
 
 ***
 
@@ -21,6 +21,9 @@ List alerts from the [date / time SQL date format](date-time-format) e.g. 2020-0
 Alerts are listed for camera specified in --json option.
 
 If you omit the --json, you get alerts for all the time for all cameras in the BlueIris system. 
+
+If camera name element is omitted, you get alerts for all the cameras in the BlueIris system. 
+If startdate name element is omitted, you get alerts for all the the time in the BlueIris system. 
 
 ***
 

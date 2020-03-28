@@ -2,7 +2,7 @@
 ### usage: BluIrisCmdJ 
 |                                          Short Version         |
 |:----------------------------------------------------------------------------|
-|[[-ad](alerts-delete)] [[-al <arg>](alerts-list)] [[-ald <arg>](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cll](clips-list)] [[-cr](cams-reset-stats)] [[-h]](help)  [[-host <arg>](host)] | [[-j <arg>](json)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [[-p <arg>](password)]  [-pl] 
+|[[-ad](alerts-delete)] [[-al](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cll](clips-list)] [[-cr](cams-reset-stats)] [[-h]](help)  [[-host <arg>](host)] | [[-j <arg>](json)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [[-p <arg>](password)]  [-pl] 
 | [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-schl](schedules-list)] [[-stg](status-get-set)] [[-sts](status-get-set)] [[-t <arg>](trigger)] [[-u <arg>](user)] [[-v](version)] |
 
 ***
@@ -10,8 +10,7 @@
 | command | description |
 |:-------------------------------- |:---------------------------------- |
 | [-ad, --alerts-delete](alerts-delete)     | Delete all alerts. |
-| [-al, --alerts-list &lt;arg&gt; ](alerts-list) | List alerts for camera short name. All cameras if arg is omitted. |
-| [-ald, --alerts-list-date &lt;arg&gt; ](alerts-list) | List alerts from date [(sql type)](date-time-format) yyyy-MM-dd hh:mm:ss e.g. 2020-03-27 23:05:00 |
+| [-al, --alerts-list](alerts-list) | List alerts. Use --json for parameters. |
 | [-ccg, --camconfig-get &lt;arg&gt;](camconfig-get-set)|  Get camera configuration: cam short name. |
 | [-ccs, --camconfig-set &lt;arg&gt;](camconfig-get-set)|  Set camera configuration: cam short name. Use --json.|
 | [-cl, --cams-list](cams-list)               |  List all available cameras. |

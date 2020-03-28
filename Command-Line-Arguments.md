@@ -2,7 +2,7 @@
 ### usage: BluIrisCmdJ 
 |                                          Short Version         |
 |:----------------------------------------------------------------------------|
-|[[-ad](alerts-delete)] [[-al](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cll](clips-list)] [[-cr](cams-reset-stats)] [[-h]](help)  [[-host <arg>](host)] | [[-j <arg>](json)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [[-p <arg>](password)]  [-pl] 
+|[[-ad](alerts-delete)] [[-al](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cll](clips-list)] [[-cr](cams-reset-stats)] [[-h]](help)  [[-host <arg>](host)] | [[-j <arg>](json)]  [[-l](logs-list)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] [-schl] [[-p <arg>](password)]  [-pl] 
 | [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-schl](schedules-list)] [[-stg](status-get-set)] [[-sts](status-get-set)] [[-t <arg>](trigger)] [[-u <arg>](user)] [[-v](version)] |
 
 ***
@@ -19,6 +19,7 @@
 | [-h, --help](help)                 | Show help. |
 | [-host, --host &lt;arg&gt;](host) | Blue Iris host to connect to. |
 | [-j, --json &lt;arg&gt; ](json)| Json for --camconfig-set, --status-set options and --clips-list. |
+| [-l, --logs-list](logs-list)|  List BI System log events. Use --json for parameters.|
 | [-lf, --log-file  &lt;arg&gt;](log-file-level)|  log file name, eg. /home/jurek/log/BlueIrisCmdJ.log. |
 | [-ll, --log-level &lt;arg&gt;](log-file-level)| Log levels: error, info, debug or trace. |
 | [-p, --password &lt;arg&gt;](password) | Password to use when connecting. |

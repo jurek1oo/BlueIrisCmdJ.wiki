@@ -4,7 +4,7 @@
 |:----------------------------------------------------------------------------|
 | [[-ad](alerts-delete)] [[-al](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cll](clips-list)] [[-cr](cams-reset-stats)] [[-h](help)] [[-host <arg>](host)] 
 [[-j <arg>](json)] [[-l](logs-list)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] | 
-| [-schl] [[-p <arg>](password)]  [-pl] [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-schl ](schedules-list)] [[-stg](status-get-set)] [[-sts](status-get-set)] [[-t <arg>](trigger)] [[-u <arg>](user)] [[-v](version)] |
+| [[-p <arg>](password)]  [-pl] [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-schl](schedules-list)] [[-stg](status-get-set)] [[-sts](status-get-set)] [[-t <arg>](trigger)] [[-u <arg>](user)] [[-v](version)] |
 
 ***
 

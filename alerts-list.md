@@ -1,10 +1,12 @@
 # -al, --alerts-list 	
 
-List alerts. Optional argument is --json with cam-short-name and startdate. 
+List alerts. 
 
 ***
 
 # -j, --json  &lt;arg&gt; 
+
+--json is an optional argument. 
 
 Example of json &lt;arg&gt;:
 
@@ -17,13 +19,13 @@ Check [--json](jspn) for format info.
 |camera | "Ceiling1"| camera short name, for all cameras, omit this element or use "index".|
 |startdate | "2020-03-27 23:05:00"  | List clips recorded after the [date/time](date-time-format). If you omit "startdate", 1970-01-01 00:00:00 is used. |
 
-List alerts from the [date / time SQL date format](date-time-format) e.g. 2020-03-27 23:05:00.
-Alerts are listed for camera specified in --json option.
+Check the [date / time SQL date format](date-time-format) e.g. 2020-03-27 23:05:00.
+
+Alerts are listed for the camera specified in --json option, starting from "startdate".
 
 If you omit the --json, you get alerts for all the time for all cameras in the BlueIris system. 
-
-If camera name element is omitted, you get alerts for all the cameras in the BlueIris system. 
-If startdate name element is omitted, you get alerts for all the the time in the BlueIris system. 
+If camera name element is omitted in json, you get alerts for all the cameras in the BlueIris system. 
+If startdate name element is omitted in json, you get alerts for all the the time in the BlueIris system. 
 
 ***
 

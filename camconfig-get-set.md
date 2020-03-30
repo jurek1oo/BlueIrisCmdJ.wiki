@@ -57,7 +57,7 @@ You do not need to send all elements in the json. Json with only a few elements 
 
 # Comment
 
-This is a strange one. You can set camera enable status to 0 or 1 (false and true). However you do not get enable status in the returning json (camconfig-get). On BI screen you can see the set command works, as the cam is disabled/enabled. You need to use --cams-list option get the isenabled status for the camera.
+This is a strange one. You can set camera enable status to 0 or 1 (false and true). However you do not get enable status in the returning json (camconfig-get). On BI screen you can see the set command works, as the cam is disabled/enabled. You need to use --cams-list option get the isEnabled status for the camera.
 
 Here is what you get from BI after you send '{"enable": 1}' (i.e. no info on enable status) the returned json:
 ```

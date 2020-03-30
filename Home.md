@@ -9,9 +9,11 @@
 * Provide Java application examples controlling Blue Iris via Jason API.
 * Get feedback from users along the way.
 
-## [System Setup](System-Setup) - what you need to run the software.
+## [System Setup](System-Setup)
+what you need to run the software.
 
-## [Command Line Arguments](Command-Line-Arguments) supported by software.
+## [Command Line Arguments](Command-Line-Arguments)
+supported by software.
 
 
 

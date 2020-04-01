@@ -21,14 +21,11 @@ java -jar target/blueiriscmdj-1.2.20_SNAPSHOT-jar-with-dependencies.jar --host 1
 
 1st to get date in seconds:
 
--date2sec "2020-03-31"
+* -date2sec "2020-03-31"
 
 2nd get thealerts:
 
--cmd alertlist -j '{"startdate":1585587600}'
+* -cmd alertlist -j '{"startdate":1585587600}'
 
 #### alertlist
 
-2nd get thealerts:
-
--cmd alertlist -j '{"startdate":1585587600}'

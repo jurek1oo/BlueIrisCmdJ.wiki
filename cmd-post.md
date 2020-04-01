@@ -43,5 +43,6 @@ Pause and un-pause the camera Ceiling1
 
 #### cliplist
 
-* -cmd cliplist 
+* -cmd cliplist -j '{"camera":"index"}'
+
 

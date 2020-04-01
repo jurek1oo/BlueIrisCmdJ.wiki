@@ -37,6 +37,8 @@ Pause and un-pause the camera Ceiling1
 
 * -cmd camconfig -j '{"camera":"Ceiling1","pause":0}'
 
-#### camconfig
+#### camlist
 
-* -cmd camconfig -j '{"camera":"Ceiling1","pause":0}'
+* -cmd camlist 
+
+

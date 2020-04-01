@@ -29,3 +29,14 @@ java -jar target/blueiriscmdj-1.2.20_SNAPSHOT-jar-with-dependencies.jar --host 1
 
 #### camconfig
 
+* -cmd camconfig -j '{"camera":"Ceiling1"}'
+
+Pause and un-pause the camera Ceiling1
+
+-cmd camconfig -j '{"camera":"Ceiling1","pause":-1}'
+
+-cmd camconfig -j '{"camera":"Ceiling1","pause":0}'
+
+#### camconfig
+
+* -cmd camconfig -j '{"camera":"Ceiling1","pause":0}'

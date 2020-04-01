@@ -4,7 +4,7 @@ Http Post to BlueIris json API, where &lt;arg&gt; is the BI command name. The ap
 
 Using just this one --cmd-post command, and the following -json option, you can issue all the calls included in this app. You just need to figure out what command to use and what -json elements to provide. 
 
-To help you with syntax, use website: .
+To help you with the syntax, use House Logix website: BI Json API interface description at https://www.houselogix.com/docs/blue-iris/BlueIris/json.htm.
 
 # -j, --json  &lt;arg&gt; 
 

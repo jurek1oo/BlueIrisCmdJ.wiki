@@ -10,7 +10,7 @@ List all available cameras in the BlueIris system.
 
 #### java -jar blueiriscmdj-?.?.?_SNAPSHOT-jar-with-dependencies.jar -host 192.168.1.42:8882 -u admin -p password --cams-list
 
-What I get  back is:
+That is what I do get back is:
 
 ```
   "data": [

@@ -23,9 +23,9 @@ java -jar target/blueiriscmdj-1.2.20_SNAPSHOT-jar-with-dependencies.jar --host 1
 
 * -date2sec "2020-04-01 04:26:40"
 
-2nd get thealerts:
+2nd get the alerts for all the BI cameras:
 
 * -cmd alertlist -j '{"camera":"index","startdate":1585690000}'
 
-#### alertlist
+#### camconfig
 

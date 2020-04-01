@@ -41,4 +41,7 @@ Pause and un-pause the camera Ceiling1
 
 * -cmd camlist 
 
+#### cliplist
+
+* -cmd cliplist 
 

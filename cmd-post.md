@@ -2,7 +2,7 @@
 
 Http Post to BlueIris json API, where &lt;arg&gt; is the BI command name. The app will provide the BI login handshake issuing two 'login' command posts. This app will use your user name, password and create MD5 hash. To see exactly what is happening, set the app log level to debug (-ll debug). 
 
-Your supplied 'cmd', is the third post call being made. You get back the BI response json. You have got to watch out, as sometimes BI response is result: fail, however a good data follows in json. If you pass wrong parameters in json with your -cmd, BI will just responds with result: fail. Not much help there, try until your get your parameters correct. The last is the final 'logout' post to BI.
+Your supplied 'cmd', is the third post call being made. You get back the BI response json. You have got to watch out, as sometimes BI response is result: fail, however a good data follows in json data elemnt. If you pass wrong parameters in json with your -cmd, BI will just responds with result: fail. Not much help there, try until your get your parameters correct. After your -cmd call, the app issues the final 'logout' post to BI.
 
 Using just this one --cmd-post command, with the -json option, you can issue all other calls included in this app. You just need to figure out what command to use and what parameters to provide. 
 

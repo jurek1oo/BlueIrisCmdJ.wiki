@@ -53,9 +53,22 @@ Pause and un-pause the camera Ceiling1
 
 * -cmd ptz -json={"camera":"Front-Watashi", "button":0, "updown":1}
 
-#### ptz
+#### status
 
-* -cmd ptz -json={"camera":"Front-Watashi", "button":0, "updown":1}
+* -cmd status -json '{"signal":1, "profile":1}'
+
+#### sysconfig
+
+* -cmd sysconfig -json '{"archive":false, "schedule":false}'
+
+#### trigger
+
+* -cmd trigger -json '{"camera":"Front-Watashi"}'
+
+-------------------------------------------------------------------------
+
+
+
 
 
 

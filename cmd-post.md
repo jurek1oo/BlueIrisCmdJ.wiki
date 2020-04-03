@@ -1,17 +1,16 @@
 # -cmd, --cmd-post  &lt;arg&gt; 
 
-Http Post to BlueIris json API, where &lt;arg&gt; is the BI command name. The app will provide the BI login handshake issuing two 'login' command posts. The 'cmd' is the third call being made. The last is the final 'logout' post to BI.
+Http Post to BlueIris json API, where &lt;arg&gt; is the BI command name. The app will provide the BI login handshake issuing two 'login' command posts. This app will use your user name, password and create MD5 hash. To see exactly what is happening, set the app log level to debug (-ll debug). 
 
-Using just this one --cmd-post command, and the following -json option, you can issue all the calls included in this app. You just need to figure out what command to use and what -json elements to provide. 
+Your supplied 'cmd', is the third post call being made. You get back the BI response json. You have got to watch out, as sometimes BI response is result: fail, however a good data follows in json. If you pass wrong parameters in json with your -cmd, BI will just responds with result: fail. Not much help there, try until your get your parameters correct. The last is the final 'logout' post to BI.
+
+Using just this one --cmd-post command, with the -json option, you can issue all other calls included in this app. You just need to figure out what command to use and what parameters to provide. 
 
 To help you with the syntax, use House Logix website: BI Json API interface description at https://www.houselogix.com/docs/blue-iris/BlueIris/json.htm.
 
 # -j, --json  &lt;arg&gt; 
 
 Json with the parameters to be send with the cmd post.
-
-Examples:
-
 
 # Example Use
 

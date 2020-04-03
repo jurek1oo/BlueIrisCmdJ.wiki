@@ -2,7 +2,7 @@
 ### usage: BluIrisCmdJ 
 |                                          Short Version         |
 |:----------------------------------------------------------------------------|
-| [[-ad](alerts-delete)] [[-al](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cll](clips-list)] [[-cr](cams-reset-stats)] [[-h](help)] [[-host <arg>](host)] 
+| [[-ad](alerts-delete)] [[-al](alerts-list)] [[-ccd <arg>](camconfig-get-set)] [[-ccs <arg>](camconfig-get-set)] [[-cl](cams-list)] [[-cll](clips-list)] [[-cmd](cmd-post)] [[-cr](cams-reset-stats)] [[-h](help)] [[-host <arg>](host)] 
 [[-j <arg>](json)] [[-l](logs-list)] [[-lf <arg>](log-file-level)] [[-ll <arg>](log-file-level)] | 
 | [[-p <arg>](password)]  [-pl] [[-ptzb <arg>](ptz)] [[-ptzc <arg>](ptz)] [[-schl](schedules-list)] [[-stg](status-get-set)] [[-sts](status-get-set)] [[-t <arg>](trigger)] [[-u <arg>](user)] [[-v](version)] |
 
@@ -16,6 +16,7 @@
 | [-ccs, --camconfig-set &lt;arg&gt;](camconfig-get-set)|  Set camera configuration: cam short name. Use --json.|
 | [-cl, --cams-list](cams-list)               |  List all available cameras. |
 | [-cll, --clips-list](clips-list)            |  List clips in NEW folder. Use -json to specify parameters. |
+| [-cmd, --cmd-post &lt;arg&gt;](cmd-post) | Generic command - can replace all others. Use -json to specify parameters. |
 | [-cr, --cams-reset-stats](cams-reset-stats) |   Reset statistics of for all cameras. |
 | [-h, --help](help)                 | Show help. |
 | [-host, --host &lt;arg&gt;](host) | Blue Iris host to connect to. |

@@ -45,4 +45,19 @@ Pause and un-pause the camera Ceiling1
 
 * -cmd cliplist -j '{"camera":"index"}'
 
+#### log
+
+* -cmd log
+
+#### ptz
+
+* -cmd ptz -json={"camera":"Front-Watashi", "button":0, "updown":1}
+
+#### ptz
+
+* -cmd ptz -json={"camera":"Front-Watashi", "button":0, "updown":1}
+
+
+
+
 

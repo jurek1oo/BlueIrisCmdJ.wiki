@@ -1,6 +1,8 @@
 # -p, --password	
 
 Password of the user connecting to BlueIris (BI) system. 
+You can omit this option and use the one in config.properties file. 
+The file has to be placed in the directory where the executable jar is located and executed.
 
 ***
 

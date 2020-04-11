@@ -3,7 +3,7 @@
 The file contains the cor BI system values to login.
 The file has to be placed in the directory where the executable jar is located and executed.
 
-*** config.properties:
+* config.properties:
 
 ------------------------------------------------------------------------------------------------
 

@@ -1,10 +1,14 @@
 # -lf, --log-file &lt;arg&gt;
 
 Log file name, it may include directory eg. /home/jurek/log/blueiriscmdj.log. Default value is blueiriscmdj.log in the directory you execute the application i.e ./blueiriscmdj.log.
+You can omit this option and use the one in config.properties file. 
+The file has to be placed in the directory where the executable jar is located and executed.
 
 # -ll, --log-level &lt;arg&gt;	
 
 Valid log levels: error, info, debug or trace. Default value is info.
+You can omit this option and use the one in config.properties file. 
+The file has to be placed in the directory where the executable jar is located and executed.
 
 # Example Use
 

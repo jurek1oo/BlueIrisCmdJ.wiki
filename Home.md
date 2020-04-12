@@ -7,14 +7,14 @@
 * Try to make the app user friendly, by providing standard Java objects.
 * -- done -- Provide command line examples of the software use.
 * -- done -- Provide friendly and helpful error messages.
-* Provide Java application examples controlling Blue Iris via http API.
-* Get feedback from users along the way.
+* -- done -- Provide Java application examples controlling Blue Iris via http API.
+* -- on going -- Get feedback from users along the way.
 
 ## [System Setup](System-Setup)
-what you need to run the software.
+ - What you need to run the software.
 
 ## [Command Line Arguments](Command-Line-Arguments)
-supported by software.
+ - Supported by software.
 
 
 

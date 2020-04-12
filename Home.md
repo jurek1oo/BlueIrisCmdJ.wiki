@@ -10,6 +10,8 @@
 * -- done -- Provide Java application examples controlling Blue Iris via http API.
 * -- on going -- Get feedback from users along the way.
 
+* Once I get hands on new version of BI 5, I will extend the software to cater for it.
+
 ## [System Setup](System-Setup)
  - What you need to run the software.
 
